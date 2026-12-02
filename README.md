@@ -2,6 +2,12 @@
 
 A high-performance, asynchronous CLI tool built with Python and Telethon. This utility is designed to help users manage their Telegram accounts by bulk-leaving groups/channels and removing stubborn "ghost" chats or bots that clutter the chat list.
 
+## Screenshot
+
+![Telegram Cleaner CLI menu](terminal.png)
+
+_The image shows the CLI menu as it appears when you run it (rendered from the tool's actual menu text — running it for real needs your Telegram API credentials)._
+
 ## ✨ Key Features
 * **Ghost Buster:** Force-removes "Ghost" chats that display the "No messages here yet" screen.
 * **Bot Banisher:** Automatically blocks and removes bots to prevent them from staying in your active dialogs.
